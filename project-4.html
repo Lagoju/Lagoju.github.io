@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An analysis of Nigerian music on Spotify from 2021 to 2026, exploring chart performance, artist representation, song longevity and collaborations using Python and Power BI.">
+  <title>The Evolution of Nigerian Music on Spotify | Jonah Peter</title>
+  <link rel="stylesheet" href="project-4.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Jonah Peter homepage">JP<span>.</span></a>
+    <nav class="project-actions" aria-label="Project links">
+      <a class="action-button action-back" href="index.html#projects">&larr; Back to projects</a>
+      <a class="action-button action-github" href="https://github.com/Lagoju/spotify-nigeria-analysis" target="_blank" rel="noopener noreferrer">Open in GitHub <span aria-hidden="true">↗</span></a>
+      <span class="action-button action-medium action-placeholder" aria-disabled="true" title="Medium article coming soon">Read on Medium · Coming Soon</span>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">PROJECT 04 <span>·</span> DECEMBER 2026</p>
+        <h1>The Evolution of Nigerian Music on Spotify <span>(2021–2026)</span></h1>
+        <p class="hero-intro">What can five years of Nigerian Spotify chart records tell us about the songs, artists and collaborations shaping the charts?</p>
+        <div class="tool-tags" aria-label="Tools used">
+          <span>Python</span><span>pandas</span><span>SciPy</span><span>Power BI</span>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="images/project-4/five_years.png" alt="Five Years of Spotify in Nigeria Power BI dashboard overview" class="hero-image">
+        <span class="image-caption">Five Years of Spotify in Nigeria · Dashboard overview</span>
+      </div>
+    </section>
+
+    <section class="quick-stats" aria-label="Project at a glance">
+      <div class="stat"><strong>5,233</strong><span>Chart-song records</span></div>
+      <div class="stat"><strong>938</strong><span>Artists represented</span></div>
+      <div class="stat"><strong>8,800</strong><span>Historical chart observations</span></div>
+      <div class="stat"><strong>5 pages</strong><span>Interactive Power BI report</span></div>
+    </section>
+
+    <section class="content-section intro-section">
+      <div class="section-heading">
+        <p class="eyebrow">THE PROJECT</p>
+        <h2>Looking beyond the charts</h2>
+      </div>
+      <div class="section-body">
+        <p>This project examines the performance and representation of Nigerian music on Spotify through collected Nigerian chart data covering the broader 2021–2026 study period. I explored song performance and longevity, artist representation, chart concentration, collaborative releases and changes in the historical Nigerian Spotify chart.</p>
+        <p>I brought together aggregated daily and weekly chart-performance data, Spotify track metadata and archived historical chart snapshots. I used <strong>Python</strong> for data collection support, preparation, identity resolution and statistical analysis, then built an interactive <strong>five-page Power BI dashboard</strong> to communicate the findings.</p>
+        <blockquote>What do Nigerian Spotify chart records reveal about changes in song performance, artist representation, chart longevity and collaboration between 2021 and 2026?</blockquote>
+        <p>The analysis focuses on patterns visible in the collected chart records. It does not attempt to explain listener motivations, establish why particular songs became popular or measure the entire Nigerian music industry.</p>
+      </div>
+    </section>
+
+    <section class="content-section findings-section">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT THE DATA SHOWED</p>
+        <h2>Key findings</h2>
+        <p class="section-lead">A few of the patterns that stood out across the song-performance and historical chart analyses.</p>
+      </div>
+      <div class="finding-grid">
+        <article class="finding-card">
+          <span class="finding-number">01</span>
+          <h3>Different measures tell different stories</h3>
+          <p>Asake led the accumulated artist chart-stream ranking with approximately <strong>1.09bn</strong> streams. FOLA, however, ranked first for average streams per song at approximately <strong>16.7m</strong>. Total performance and average song performance reveal different dimensions of success.</p>
+        </article>
+        <article class="finding-card">
+          <span class="finding-number">02</span>
+          <h3>Most chart runs were relatively short</h3>
+          <p>Among the 4,983 songs with available daily chart-duration data, the median was <strong>9 days</strong>. Approximately <strong>68.2%</strong> accumulated no more than 30 chart days, while about 11.2% exceeded 180 days.</p>
+        </article>
+        <article class="finding-card">
+          <span class="finding-number">03</span>
+          <h3>Collaboration was common, but not a clear advantage</h3>
+          <p>Collaborations represented <strong>43.55%</strong> of the song records. The statistical tests did not establish a significant difference between solo and collaborative songs in daily chart streams or chart duration at the 5% level.</p>
+        </article>
+        <article class="finding-card">
+          <span class="finding-number">04</span>
+          <h3>Some later snapshots had higher chart streams</h3>
+          <p>Combined daily stream values across the captured Top 200 were higher in some later observations than in the earliest displayed observation. The archive is irregular, so this is a comparison of available snapshots, not a continuous growth series.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section artist-highlight">
+      <div class="highlight-copy">
+        <p class="eyebrow">ARTIST PERFORMANCE</p>
+        <h2>There isn't just one way to lead a chart.</h2>
+        <p>Asake stood out across accumulated artist chart streams, number-one songs and average historical representation. But the average-streams-per-song ranking told a different story, with FOLA in first place.</p>
+        <p>That distinction was an important reminder throughout the project: a large accumulated total, a strong average, a number-one achievement and repeated chart appearances are related, but they are not interchangeable measures.</p>
+      </div>
+      <div class="highlight-metrics">
+        <div><span>Highest accumulated artist streams</span><strong>Asake · 1.09bn</strong></div>
+        <div><span>Highest average streams per song</span><strong>FOLA · 16.7m</strong></div>
+        <div><span>Most number-one songs</span><strong>Asake · 19</strong></div>
+      </div>
+    </section>
+
+    <section class="content-section dashboard-section">
+      <div class="section-heading">
+        <p class="eyebrow">POWER BI</p>
+        <h2>Five pages, five angles on the data</h2>
+        <p class="section-lead">The interactive report brings the analysis together, moving from the overall picture to artists, songs, collaborations and historical chart patterns.</p>
+      </div>
+      <div class="dashboard-grid">
+        <article class="dashboard-card dashboard-card-large">
+          <img src="images/project-4/five_years.png" alt="Power BI overview page showing key Spotify Nigeria chart metrics, artists and songs" loading="lazy">
+          <div><span>PAGE 01 · OVERVIEW</span><h3>Five Years of Spotify in Nigeria</h3><p>Dataset KPIs, leading artists and songs, and the release-year composition of the collected records.</p></div>
+        </article>
+        <article class="dashboard-card">
+          <img src="images/project-4/the_artists.png" alt="Power BI artist landscape dashboard" loading="lazy">
+          <div><span>PAGE 02 · ARTIST LANDSCAPE</span><h3>The Artists Shaping Nigeria's Spotify Charts</h3><p>Historical artist representation, number-one songs and average streams per song.</p></div>
+        </article>
+        <article class="dashboard-card">
+          <img src="images/project-4/the_songs.png" alt="Power BI song performance and chart longevity dashboard" loading="lazy">
+          <div><span>PAGE 03 · SONG PERFORMANCE</span><h3>The Songs Behind the Numbers</h3><p>Chart longevity, accumulated streams versus chart days, and the distribution of song duration.</p></div>
+        </article>
+        <article class="dashboard-card">
+          <img src="images/project-4/the_collabs.png" alt="Power BI collaboration dashboard comparing solo and collaborative songs" loading="lazy">
+          <div><span>PAGE 04 · COLLABORATION</span><h3>The Power of Collaboration</h3><p>Solo and collaborative performance, artist partnerships and collaboration share by release year.</p></div>
+        </article>
+        <article class="dashboard-card">
+          <img src="images/project-4/historical.png" alt="Power BI historical Nigerian Spotify chart trends dashboard" loading="lazy">
+          <div><span>PAGE 05 · HISTORICAL TRENDS</span><h3>The Evolution of Nigeria's Spotify Charts</h3><p>Combined streams across archived snapshots, artist representation and streams by chart-position group.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section process-section">
+      <div class="section-heading">
+        <p class="eyebrow">HOW I APPROACHED IT</p>
+        <h2>From scattered records to an analytical model</h2>
+      </div>
+      <div class="process-list">
+        <article class="process-item"><span>01</span><div><h3>Collect and prepare chart performance data</h3><p>I organised the aggregated daily and weekly chart data into song-level and artist-level performance tables. The principal song dataset contained 5,233 records.</p></div></article>
+        <article class="process-item"><span>02</span><div><h3>Resolve Spotify track identities</h3><p>I retrieved Spotify metadata to enrich chart records with track IDs, credited artists, release details and ISRCs. Candidate matches were assessed rather than automatically accepted. Ambiguous records remained flagged for review.</p></div></article>
+        <article class="process-item"><span>03</span><div><h3>Reconstruct historical chart snapshots</h3><p>I used the Internet Archive's CDX index to identify archived versions of the Kworb Nigeria daily chart, then used Python to retrieve and extract 44 snapshots containing 8,800 chart observations.</p></div></article>
+        <article class="process-item"><span>04</span><div><h3>Validate and integrate the datasets</h3><p>I checked snapshot completeness, chart-position uniqueness, missing metrics, artist-name variations and repeated identifiers. The song-performance and identity-resolution files were integrated with a one-to-one left merge using <code>track_key</code>.</p></div></article>
+        <article class="process-item"><span>05</span><div><h3>Analyse and communicate the findings</h3><p>I used pandas and SciPy for aggregation, descriptive analysis, Spearman correlations and Mann–Whitney U tests. The prepared analytical tables were then modelled and presented in Power BI.</p></div></article>
+      </div>
+    </section>
+
+    <section class="content-section challenges-section">
+      <div class="section-heading">
+        <p class="eyebrow">THE WORK BEHIND THE WORK</p>
+        <h2>Data collection wasn't straightforward</h2>
+      </div>
+      <div class="section-body">
+        <p>One of the most demanding parts of the project was retrieving and matching Spotify metadata for thousands of chart songs. That process took approximately <strong>one month</strong> and involved candidate searches, match evaluation, API response handling and building a reusable local cache.</p>
+        <p>Changes and restrictions in Spotify's developer environment interrupted the retrieval process. Rather than repeatedly retry restricted requests or rely on paid alternatives, I retained the candidate-search results and reused the metadata already collected.</p>
+        <p>The local track cache also became corrupted. I recovered a complete cache containing <strong>13,713 records</strong>, checked the restored track IDs and kept the damaged original separately for reference. This avoided having to repeat the entire metadata collection process.</p>
+        <p>These challenges shaped the analysis: uncertain track matches were not forced, incomplete historical observations were retained and flagged, and repeated Spotify IDs or ISRCs were investigated without automatically deleting records.</p>
+      </div>
+    </section>
+
+    <section class="content-section limitations-section">
+      <div class="section-heading">
+        <p class="eyebrow">READING THE RESULTS CAREFULLY</p>
+        <h2>Scope and limitations</h2>
+        <p class="section-lead">The findings are useful within the boundaries of the collected data. Those boundaries matter.</p>
+      </div>
+      <div class="limitations-grid">
+        <article><h3>Historical coverage</h3><p>The 44 archived snapshots begin in February 2023 and are irregularly spaced. Equivalent snapshots for 2021 and 2022 were unavailable, and missing periods were not interpolated.</p></article>
+        <article><h3>Partial 2026 data</h3><p>The collected historical observations end in November 2026. The 2026 comparisons are partial and should not be read as complete calendar-year results.</p></article>
+        <article><h3>Identity uncertainty</h3><p>Of 5,233 song records, 3,717 had ISRC-supported identity evidence, 1,414 had competing candidates requiring manual review and 102 had no candidate.</p></article>
+        <article><h3>Chart data is not all listening</h3><p>Kworb chart records do not represent every song streamed by Nigerian Spotify users, all listening contexts or the wider Nigerian music industry.</p></article>
+        <article><h3>Associations are not causes</h3><p>Correlations and group comparisons are descriptive. The analysis does not establish that chart longevity or collaboration causes stronger streaming performance.</p></article>
+        <article><h3>Metrics have different meanings</h3><p>Accumulated streams, daily chart days, weekly chart weeks, peak position and historical appearances measure different things and should not be treated as interchangeable.</p></article>
+      </div>
+      <p class="small-note">A further validation note: the dashboard displays <em>Terminator</em> at 1,835 accumulated days, while the song-level analysis records a maximum of 1,520 days. The README identifies this discrepancy as unverified, potentially due to title-level aggregation.</p>
+    </section>
+
+    <section class="conclusion-section">
+      <p class="eyebrow">TAKEAWAY</p>
+      <h2>Nigerian Spotify chart performance is multidimensional.</h2>
+      <p>Accumulated streams, song longevity, artist representation, number-one achievements and collaboration patterns each reveal a different part of the picture. Bringing them together made it possible to move beyond a simple ranking and examine how chart performance changes depending on the question being asked.</p>
+      <p class="conclusion-note">These conclusions describe the collected Nigerian Spotify chart records, not the entirety of Nigerian music consumption or the causes of musical popularity.</p>
+    </section>
+
+    <section class="sources-section">
+      <h2>Sources</h2>
+      <div class="source-links">
+        <a href="https://kworb.net/spotify/country/ng_daily.html" target="_blank" rel="noopener noreferrer">Kworb · Spotify Nigeria Daily Chart ↗</a>
+        <a href="https://web.archive.org/" target="_blank" rel="noopener noreferrer">Internet Archive ↗</a>
+        <a href="https://developer.spotify.com/documentation/web-api" target="_blank" rel="noopener noreferrer">Spotify for Developers · Web API ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <nav class="project-actions footer-actions" aria-label="Project links">
+      <a class="action-button action-back" href="index.html#projects">&larr; Back to projects</a>
+      <a class="action-button action-github" href="https://github.com/Lagoju/spotify-nigeria-analysis" target="_blank" rel="noopener noreferrer">Open in GitHub <span aria-hidden="true">↗</span></a>
+      <span class="action-button action-medium action-placeholder" aria-disabled="true" title="Medium article coming soon">Read on Medium · Coming Soon</span>
+    </nav>
+    <p>© 2026 Jonah Peter. Built with curiosity and a lot of data.</p>
+  </footer>
+</body>
+</html>
